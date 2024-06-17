@@ -1,0 +1,1 @@
+Compartilhando conhecimentos sobre a arquitetura.
